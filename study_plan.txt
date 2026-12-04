@@ -1,6 +1,8 @@
+
 - Belajar PHP Uncover
 - Belajar MySQL Uncover
-
+- Belajar AI
+- Belajar Laravel (uncover dan depth #1)
 
 Pembelian:
 - Beli buku PHP OOP Uncover
