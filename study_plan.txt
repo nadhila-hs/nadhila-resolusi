@@ -1,2 +1,3 @@
-- Belajar PHP Uncover
-- Belajar MySQL Uncover
+- Belajar PHP Uncover (prioritas)
+- Belajar AI
+- Belajar Laravel (uncover dan depth #1)
