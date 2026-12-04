@@ -8,3 +8,4 @@ Daily Plan Nadhila
 Waktu luang
 - buat focus extension
 - cari asset (image, icon dll) dn desain utk web undangan
+- baca buku PHP Uncover
